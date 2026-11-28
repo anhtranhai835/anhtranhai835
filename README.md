@@ -2,8 +2,6 @@
 
 <img src="./assets/banner-835-2026.svg" width="100%" alt="835" />
 
-<img src="./assets/divider-city-a-2026.jpg" width="100%" alt="" />
-
 <a href="https://github.com/anhtranhai835/T-Solve"><img src="./assets/panel-tsolve-city-2026.svg" width="49%" alt="T-Solve: resolved tickets become reviewed, searchable solutions" /></a>
 <a href="https://github.com/anhtranhai835/trume"><img src="./assets/panel-trume-city-2026.svg" width="49%" alt="trume: a spec + TDD harness for Claude Code and Codex" /></a>
 
