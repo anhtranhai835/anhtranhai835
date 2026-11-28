@@ -107,6 +107,16 @@
         <path d="M858 150 C 920 136, 990 152, 1030 180 C 994 194, 930 202, 868 201 C 846 194, 843 162, 858 150 Z" fill="url(#visor)"/>
       </g>
       <path d="M880 156 C 930 150, 975 160, 1004 174" stroke="#ffffff" stroke-opacity="0.75" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <!-- eyes glowing through the visor -->
+      <g filter="url(#glow)">
+        <path d="M918 170 L986 168 L992 178 L926 184 Z" fill="#f2ffe9"/>
+        <path d="M934 173 L978 172 L980 177 L938 180 Z" fill="#0a3d10"/>
+      </g>
+      <!-- jaw and mouth -->
+      <path d="M872 214 C 930 222, 990 212, 1036 190" stroke="#4fd2ff" stroke-opacity="0.7" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <path d="M990 206 L1012 200 M1000 210 L1024 202" stroke="#39ff14" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+      <!-- ear fin -->
+      <path d="M768 176 L686 150 L712 170 L700 176 L762 198 Z" fill="#0b1322" stroke="#4fd2ff" stroke-opacity="0.6"/>
 
       <!-- cheek chevrons -->
       <g fill="#39ff14">
