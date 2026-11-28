@@ -140,8 +140,8 @@
       <text x="30" y="192" font-family="Georgia,'Times New Roman',serif" font-size="140" font-weight="900" fill="url(#title)" stroke="#2b2418" stroke-width="3" letter-spacing="4">XLR8</text>
     </g>
     <text x="104" y="222" font-family="Georgia,'Times New Roman',serif" font-size="19" font-style="italic" letter-spacing="7" fill="#e0b264">BUILT FOR SPEED</text>
-    <polygon points="70,262 560,250 566,290 76,304" fill="#efe2c2" opacity="0.92" filter="url(#brush)"/>
-    <text x="96" y="286" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="15" letter-spacing="2" fill="#2b2418">backend developer · java · spring boot · typescript</text>
+    <polygon points="70,262 610,250 616,290 76,304" fill="#efe2c2" opacity="0.92" filter="url(#brush)"/>
+    <text x="94" y="285" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="13" letter-spacing="1" fill="#2b2418">backend developer · java · spring boot · typescript</text>
 
     <rect width="1200" height="340" filter="url(#grain)" opacity="0.5"/>
     <rect x="2" y="2" width="1196" height="336" rx="13" fill="none" stroke="#2b2418" stroke-width="4"/>
