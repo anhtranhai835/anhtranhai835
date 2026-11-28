@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0:05070d,55:0b1d3a,100:00b4ff&height=200&section=header&text=XLR8&fontSize=96&fontColor=39ff14&fontAlign=72&fontAlignY=42&rotate=-12&stroke=00b4ff&strokeWidth=2&desc=⚡%20built%20for%20speed%20⚡&descSize=18&descAlign=72&descAlignY=72" alt="XLR8" />
+<img src="./assets/banner.svg" width="100%" alt="XLR8 - built for speed" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2200&pause=600&color=39FF14&center=true&vCenter=true&width=620&lines=%3E+accelerating+backend+systems...;%3E+Java+%C2%B7+Spring+Boot+%C2%B7+TypeScript;%3E+shipping+tools+that+keep+AI+agents+honest;%3E+zero+to+deployed%2C+no+brakes" alt="Typing intro" />
 
