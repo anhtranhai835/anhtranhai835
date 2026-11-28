@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero-city-2026.jpg" width="100%" alt="A Cubist painting of a modern hillside city: towers, pylons, arches and winding roads in earth tones" />
+<img src="./assets/banner-835-2026.svg" width="100%" alt="835" />
 
 <img src="./assets/divider-city-a-2026.jpg" width="100%" alt="" />
 
