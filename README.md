@@ -72,9 +72,5 @@ research ▸ grill ▸ spec ▸ plan
 </div>
 
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=anhtranhai835&bg_color=05070d&color=00b4ff&line=39ff14&point=ffffff&area=true&area_color=0b1d3a&hide_border=true&custom_title=Acceleration%20curve" alt="Contribution graph" />
-</div>
-
-<div align="center">
 <img src="https://capsule-render.vercel.app/api?type=slice&color=0:00b4ff,45:0b1d3a,100:05070d&height=110&section=footer&rotate=12" alt="" />
 </div>
