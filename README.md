@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="XLR8 - built for speed" />
+<img src="./assets/banner.svg" width="100%" alt="An original Cubist landscape: houses on a hillside framed by trees" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=22&duration=2600&pause=700&color=C98A3E&center=true&vCenter=true&width=640&lines=backend+systems%2C+built+plane+by+plane;Java+%C2%B7+Spring+Boot+%C2%B7+TypeScript;tools+that+keep+AI+agents+honest" alt="Typing intro" />
 
@@ -68,7 +68,7 @@ research · grill · spec · plan
 ### 📜 Catalogue
 
 <div align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=anhtranhai835&show_icons=true&hide_border=true&count_private=true&bg_color=2b2418&title_color=e0b264&icon_color=8fa27a&text_color=efe2c2&ring_color=c98a3e&custom_title=XLR8%20%C2%B7%20catalogue" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=anhtranhai835&show_icons=true&hide_border=true&count_private=true&bg_color=2b2418&title_color=e0b264&icon_color=8fa27a&text_color=efe2c2&ring_color=c98a3e&custom_title=catalogue" alt="GitHub stats" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anhtranhai835&layout=compact&hide_border=true&langs_count=6&bg_color=2b2418&title_color=e0b264&text_color=efe2c2&custom_title=pigments" alt="Top languages" />
 </div>
 
