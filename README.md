@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="An original Cubist landscape: houses on a hillside framed by trees" />
+<img src="./assets/still-life-2026.svg" width="100%" alt="An original Cubist still life: a laptop, coffee, phone and headphones on a desk before a city skyline" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=22&duration=2600&pause=700&color=C98A3E&center=true&vCenter=true&width=640&lines=backend+systems%2C+built+plane+by+plane;Java+%C2%B7+Spring+Boot+%C2%B7+TypeScript;tools+that+keep+AI+agents+honest" alt="Typing intro" />
 
